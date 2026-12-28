@@ -42,7 +42,7 @@ src/
     galleria.json           ★ elenco foto della galleria (file + alt + didascalia)
   content/eventi/*.md       ★ eventi e news (content collection, schema in src/content.config.ts)
   assets/
-    brand/logo.webp         ★ logo ufficiale (scudo con conchiglia, corona e guantoni, nastro "Fight Club", sfondo trasparente)
+    brand/logo.webp         ★ logo ufficiale (conchiglia-pugile con guantoni, coralli, nastro "Fight Club", sfondo trasparente)
     foto/                   foto di discipline, chi siamo, eventi (ottimizzate da astro:assets → AVIF/WebP)
     foto/galleria/          foto della galleria
   styles/tokens.css         design token (colori, font, spazi, movimento)
