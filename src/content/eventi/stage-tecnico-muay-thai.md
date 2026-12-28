@@ -6,7 +6,7 @@ tipo: evento
 descrizione: "Tre ore sul clinch con un maestro ospite. Aperto a tutti gli iscritti, dai principianti agli agonisti."
 immagine: ../../assets/foto/evento-stage.jpg
 alt: "Immagine segnaposto per lo stage di Muay Thai"
-luogo: "Palestra Shell Fighters, Siena"
+luogo: "Palestra Fight Club, Siena"
 orario: "Domenica, 10:00 – 13:00"
 segnaposto: true
 ---

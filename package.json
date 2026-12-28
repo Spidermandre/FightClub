@@ -1,9 +1,9 @@
 {
-  "name": "shell-fighters",
+  "name": "fight-club",
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "Sito di Shell Fighters, associazione sportiva di contradaioli del Nicchio – Siena",
+  "description": "Sito di Fight Club, associazione sportiva di contradaioli del Nicchio – Siena",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

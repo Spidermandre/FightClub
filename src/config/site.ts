@@ -7,16 +7,16 @@
  */
 
 export const SITE = {
-  nome: 'Shell Fighters',
+  nome: 'Fight Club',
   /** Denominazione legale completa. */
-  ragioneSociale: 'A.S.D. Shell Fighters', // TODO: verificare la denominazione esatta da statuto
+  ragioneSociale: 'A.S.D. Fight Club', // TODO: verificare la denominazione esatta da statuto
   motto: 'Nati nel Nicchio. Forgiati sul tappeto.',
   descrizione:
-    'Shell Fighters è l’associazione sportiva indipendente dei contradaioli del Nicchio a Siena: Boxe e Muay Thai per ragazzi e adulti, con corsi per principianti e per avanzati.',
+    'Fight Club è l’associazione sportiva indipendente dei contradaioli del Nicchio a Siena: Boxe e Muay Thai per ragazzi e adulti, con corsi per principianti e per avanzati.',
   /** Frase di indipendenza dalla Contrada: compare in home e nel footer. */
   indipendenza: 'Associazione sportiva indipendente di contradaioli del Nicchio',
   disclaimer:
-    'Shell Fighters non è un organo ufficiale della Nobile Contrada del Nicchio e non ne usa lo stemma.',
+    'Fight Club non è un organo ufficiale della Nobile Contrada del Nicchio e non ne usa lo stemma.',
 
   /** Età minima per l’iscrizione (usata da modulo e testi). */
   etaMinima: 16, // TODO: confermare l’età minima
@@ -30,7 +30,7 @@ export const SITE = {
 
   /** Indirizzo della palestra (dove ci si allena). */
   palestra: {
-    nome: 'Palestra Shell Fighters', // TODO
+    nome: 'Palestra Fight Club', // TODO
     via: 'Via Esempio 1', // TODO: indirizzo reale
     cap: '53100',
     citta: 'Siena',
@@ -44,7 +44,7 @@ export const SITE = {
   legale: {
     codiceFiscale: '00000000000', // TODO: codice fiscale dell’associazione
     sedeLegale: 'Via Esempio 1, 53100 Siena (SI)', // TODO
-    titolareTrattamento: 'A.S.D. Shell Fighters, in persona del legale rappresentante pro tempore', // TODO
+    titolareTrattamento: 'A.S.D. Fight Club, in persona del legale rappresentante pro tempore', // TODO
   },
 
   social: {
@@ -55,7 +55,7 @@ export const SITE = {
 } as const;
 
 /** Link WhatsApp generico (pulsante flottante e pulsanti "Scrivici"). */
-export function linkWhatsApp(testo = 'Ciao Shell Fighters! Vorrei avere qualche informazione.') {
+export function linkWhatsApp(testo = 'Ciao Fight Club! Vorrei avere qualche informazione.') {
   return `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(testo)}`;
 }
 

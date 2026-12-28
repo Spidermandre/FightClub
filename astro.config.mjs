@@ -6,10 +6,10 @@ import sitemap from '@astrojs/sitemap';
  * PUBBLICAZIONE
  * Oggi il sito è servito da GitHub Pages su https://spidermandre.github.io/Shell-Fighters/
  *
- * Se un giorno ci sarà un dominio proprio (es. https://www.shellfighters.it):
- *   1. imposta  site: 'https://www.shellfighters.it'
+ * Se un giorno ci sarà un dominio proprio (es. https://www.fightclubsiena.it):
+ *   1. imposta  site: 'https://www.fightclubsiena.it'
  *   2. imposta  base: '/'
- *   3. crea il file public/CNAME con dentro solo il dominio (es. www.shellfighters.it)
+ *   3. crea il file public/CNAME con dentro solo il dominio (es. www.fightclubsiena.it)
  *   4. aggiorna l'URL della sitemap in public/robots.txt
  */
 export default defineConfig({

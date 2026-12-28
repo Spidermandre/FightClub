@@ -17,7 +17,7 @@ const lezioni = lezioniDi(d.slug);
 const i = DISCIPLINE.findIndex((x) => x.slug === d.slug);
 const prossima = DISCIPLINE[(i + 1) % DISCIPLINE.length];
 ---
-<Base titolo={d.nome} descrizione={`${d.nome} a Siena con Shell Fighters: ${d.breve}`}>
+<Base titolo={d.nome} descrizione={`${d.nome} a Siena con Fight Club: ${d.breve}`}>
   <section class="dhero" aria-labelledby="titolo-pagina">
     <div class="dhero__foto duotone" aria-hidden="true">
       <Picture src={d.foto} alt="" widths={[800, 1200, 1600]} sizes="100vw" formats={['avif', 'webp']} loading="eager" fetchpriority="high" />

@@ -1,6 +1,6 @@
-# CLAUDE.md — Guida al progetto Shell Fighters
+# CLAUDE.md — Guida al progetto Fight Club
 
-Sito statico (Astro 7) dell'associazione sportiva **Shell Fighters** di Siena: contradaioli della Nobile Contrada del
+Sito statico (Astro 7) dell'associazione sportiva **Fight Club** di Siena: contradaioli della Nobile Contrada del
 Nicchio che praticano **Boxe e Muay Thai**, ciascuna con due corsi: **Principianti** e **Avanzati**. Sito **solo in italiano**, pubblicato su GitHub Pages in
 `/Shell-Fighters/`. Le modifiche future verranno chieste a Claude Code: questo file spiega dove mettere le mani.
 
@@ -79,7 +79,7 @@ tipo: evento                # evento | news
 descrizione: "Una o due frasi (max 200 caratteri): appare nelle card e nei motori di ricerca."
 immagine: ../../assets/foto/nome-foto.jpg
 alt: "Descrizione della foto per chi non vede"
-luogo: "Palestra Shell Fighters, Siena"   # facoltativo
+luogo: "Palestra Fight Club, Siena"   # facoltativo
 orario: "Dalle 19:00 alle 21:00"          # facoltativo
 bozza: false                # true = non pubblicato
 ---

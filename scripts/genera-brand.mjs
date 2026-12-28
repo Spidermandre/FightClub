@@ -63,7 +63,7 @@ p{font-family:Cormorant;font-style:italic;font-size:44px;margin-top:26px}
 .corde b{height:4px}.corde b:nth-child(1){background:#c8102e}.corde b:nth-child(2){background:#f5f0e6;opacity:.85}.corde b:nth-child(3){background:#174ba6}
 </style></head><body><div class="fasce"></div><img class="icona" src="data:image/png;base64,${logoOg}" alt="">
 <div class="testo"><div class="occ"><span>Siena</span><i></i><span>Contradaioli del Nicchio</span></div>
-<h1>Shell<span>Fighters</span></h1><p>Nati nel Nicchio. Forgiati sul tappeto.</p></div>
+<h1>Fight<span>Club</span></h1><p>Nati nel Nicchio. Forgiati sul tappeto.</p></div>
 <div class="corde"><b></b><b></b><b></b></div></body></html>`;
 
 const { chromium } = require('playwright');

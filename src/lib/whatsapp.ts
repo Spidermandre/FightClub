@@ -15,7 +15,7 @@ export interface DatiIscrizione {
 
 export function messaggioIscrizione(d: DatiIscrizione): string {
   const righe = [
-    '*RICHIESTA DI ISCRIZIONE – SHELL FIGHTERS*',
+    '*RICHIESTA DI ISCRIZIONE – FIGHT CLUB*',
     '',
     `👤 *Nome e cognome:* ${d.nome}`,
     `🎂 *Età:* ${d.eta} anni`,
@@ -26,7 +26,7 @@ export function messaggioIscrizione(d: DatiIscrizione): string {
   ];
   const msg = d.messaggio?.trim();
   if (msg) righe.push('', '💬 *Messaggio:*', msg);
-  righe.push('', '✅ Ho letto l’informativa privacy.', '', '_Inviato dal modulo del sito Shell Fighters_');
+  righe.push('', '✅ Ho letto l’informativa privacy.', '', '_Inviato dal modulo del sito Fight Club_');
   return righe.join('\n');
 }
 

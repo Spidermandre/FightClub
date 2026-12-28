@@ -13,7 +13,7 @@ Quando aggiungi foto vere, elencale qui con questo formato:
 |---|---|---|---|---|
 | `src/assets/foto/disciplina-boxe.jpg` | Pugile in guardia | Nome Cognome | https://unsplash.com/photos/… | Unsplash License |
 
-Le foto scattate dall'associazione vanno indicate come "Archivio Shell Fighters"; per le persone riconoscibili serve il
+Le foto scattate dall'associazione vanno indicate come "Archivio Fight Club"; per le persone riconoscibili serve il
 consenso alla pubblicazione.
 
 ## Caratteri tipografici (ospitati in locale con Fontsource)
@@ -24,7 +24,7 @@ consenso alla pubblicazione.
 
 ## Logo
 
-Logo ufficiale di Shell Fighters, fornito dall'associazione (`src/assets/brand/logo.webp`). Favicon, icone e `og.png`
+Logo fornito dall'associazione (TODO: la scritta riporta ancora il vecchio nome "Shell Fighters": sostituire con il logo Fight Club) (`src/assets/brand/logo.webp`). Favicon, icone e `og.png`
 ne sono derivati con `npm run brand`. **Non** riproduce lo stemma della Nobile Contrada del Nicchio.
 
 ## Mappa

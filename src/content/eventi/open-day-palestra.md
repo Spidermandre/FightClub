@@ -6,7 +6,7 @@ tipo: evento
 descrizione: "Una serata per conoscere istruttori, discipline e orari. Riservata ai contradaioli del Nicchio che vogliono iniziare."
 immagine: ../../assets/foto/evento-open-day.jpg
 alt: "Immagine segnaposto per la serata a porte aperte"
-luogo: "Palestra Shell Fighters, Siena"
+luogo: "Palestra Fight Club, Siena"
 orario: "Dalle 19:00 alle 21:30"
 segnaposto: true
 ---
