@@ -2,10 +2,16 @@
 
 ## Immagini
 
-Al momento **non ci sono foto di repertorio**: durante lo sviluppo l'accesso a Unsplash e Pexels era bloccato dalla rete
-dell'ambiente di lavoro. Tutte le immagini in `src/assets/foto/` sono **segnaposto grafici originali**, generati da
-`scripts/genera-segnaposto.mjs` (gradienti duotone blu/oro, retino, corde del ring, scritta della disciplina). Non hanno
-vincoli di licenza.
+Immagini fornite dall'associazione:
+
+| File | Soggetto |
+|---|---|
+| `src/assets/foto/chi-siamo.jpg` | Palestra con la conchiglia sul muro, atleta che si fascia le mani |
+| `src/assets/foto/disciplina-boxe.jpg` | Pugile con guantoni rossi |
+| `src/assets/foto/disciplina-muay-thai.jpg` | Calcio circolare al sacco |
+
+Le altre immagini in `src/assets/foto/` (eventi, galleria) sono ancora **segnaposto grafici originali**, generati da
+`scripts/genera-segnaposto.mjs`, senza vincoli di licenza.
 
 Quando aggiungi foto vere, elencale qui con questo formato:
 

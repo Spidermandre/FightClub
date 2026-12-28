@@ -82,7 +82,7 @@ export const DISCIPLINE: Disciplina[] = [
       },
     ],
     foto: fotoBoxe,
-    alt: 'Immagine segnaposto per la disciplina Boxe' /* TODO: alt della foto reale */,
+    alt: 'Pugile con i guantoni rossi che sferra un diretto verso l’obiettivo, in una palestra in penombra',
   },
   {
     slug: 'muay-thai',
@@ -121,7 +121,7 @@ export const DISCIPLINE: Disciplina[] = [
       },
     ],
     foto: fotoMuay,
-    alt: 'Immagine segnaposto per la disciplina Muay Thai' /* TODO: alt della foto reale */,
+    alt: 'Atleta di Muay Thai con fascia al capo e paratibie blu che colpisce il sacco con un calcio circolare',
   },
 ];
 
