@@ -2,7 +2,7 @@
 
 Sito statico (Astro 7) dell'associazione sportiva **Fight Club** di Siena: contradaioli della Nobile Contrada del
 Nicchio che praticano **Boxe e Muay Thai**, ciascuna con due corsi: **Principianti** e **Avanzati**. Sito **solo in italiano**, pubblicato su GitHub Pages in
-`/Shell-Fighters/`. Le modifiche future verranno chieste a Claude Code: questo file spiega dove mettere le mani.
+`/FightClub/`. Le modifiche future verranno chieste a Claude Code: questo file spiega dove mettere le mani.
 
 ## Regole d'identità (da rispettare sempre)
 
@@ -21,7 +21,7 @@ Nicchio che praticano **Boxe e Muay Thai**, ciascuna con due corsi: **Principian
 
 ```bash
 npm install          # dipendenze
-npm run dev          # sviluppo: http://localhost:4321/Shell-Fighters/
+npm run dev          # sviluppo: http://localhost:4321/FightClub/
 npm run build        # build in dist/ (deve passare senza errori prima di ogni commit)
 npm run preview      # anteprima della build
 npm run brand        # rigenera favicon, icone e og.png dal logo (richiede Playwright)
@@ -33,7 +33,7 @@ Pubblicazione: push su `main` → `.github/workflows/deploy.yml` → GitHub Page
 ## Mappa del progetto
 
 ```
-astro.config.mjs            site + base (/Shell-Fighters) — istruzioni per un dominio proprio nel commento
+astro.config.mjs            site + base (/FightClub) — istruzioni per un dominio proprio nel commento
 src/
   config/site.ts            ★ contatti, WhatsApp, email, indirizzo+coordinate, dati legali, social, età minima, menu
   data/

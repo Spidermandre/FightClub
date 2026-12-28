@@ -1,4 +1,4 @@
-/** Costruisce un percorso interno rispettando la `base` di astro.config (es. /Shell-Fighters). */
+/** Costruisce un percorso interno rispettando la `base` di astro.config (es. /FightClub). */
 export function url(percorso = '/'): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const p = percorso.startsWith('/') ? percorso : `/${percorso}`;

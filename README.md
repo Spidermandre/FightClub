@@ -17,7 +17,7 @@ npm install
 npm run dev
 ```
 
-Il sito è su http://localhost:4321/Shell-Fighters/ e si aggiorna da solo a ogni modifica.
+Il sito è su http://localhost:4321/FightClub/ e si aggiorna da solo a ogni modifica.
 
 ## Build e anteprima
 
@@ -34,7 +34,7 @@ Il sito pronto finisce nella cartella `dist/`.
 ## Pubblicazione
 
 Ogni push sul ramo `main` avvia la GitHub Action `.github/workflows/deploy.yml`, che costruisce il sito e lo pubblica su
-**https://spidermandre.github.io/Shell-Fighters/**.
+**https://spidermandre.github.io/FightClub/**.
 
 Da fare **una volta sola** sul repository GitHub: *Settings → Pages → Build and deployment → Source: GitHub Actions*.
 
@@ -42,7 +42,7 @@ Da fare **una volta sola** sul repository GitHub: *Settings → Pages → Build 
 
 1. In `astro.config.mjs` imposta `site: 'https://www.tuodominio.it'` e `base: '/'`.
 2. Crea `public/CNAME` con dentro solo il dominio.
-3. Aggiorna l'indirizzo della sitemap in `public/robots.txt` e `start_url`/icone in `public/manifest.webmanifest` (togli `/Shell-Fighters`).
+3. Aggiorna l'indirizzo della sitemap in `public/robots.txt` e `start_url`/icone in `public/manifest.webmanifest` (togli `/FightClub`).
 4. Configura il DNS come indicato da GitHub Pages.
 
 ## Script di servizio

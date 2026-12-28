@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Se cambi dominio, aggiorna anche questo indirizzo (vedi astro.config.mjs)
-Sitemap: https://spidermandre.github.io/Shell-Fighters/sitemap-index.xml
+Sitemap: https://spidermandre.github.io/FightClub/sitemap-index.xml

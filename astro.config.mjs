@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 /**
  * PUBBLICAZIONE
- * Oggi il sito è servito da GitHub Pages su https://spidermandre.github.io/Shell-Fighters/
+ * Oggi il sito è servito da GitHub Pages su https://spidermandre.github.io/FightClub/
  *
  * Se un giorno ci sarà un dominio proprio (es. https://www.fightclubsiena.it):
  *   1. imposta  site: 'https://www.fightclubsiena.it'
@@ -14,7 +14,7 @@ import sitemap from '@astrojs/sitemap';
  */
 export default defineConfig({
   site: 'https://spidermandre.github.io',
-  base: '/Shell-Fighters',
+  base: '/FightClub',
   trailingSlash: 'ignore',
   integrations: [sitemap({ filter: (page) => !page.includes('/404') })],
   image: {
