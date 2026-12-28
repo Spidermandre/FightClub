@@ -16,7 +16,7 @@ export const SITE = {
   /** Frase di indipendenza dalla Contrada: compare in home e nel footer. */
   indipendenza: 'Associazione sportiva indipendente di contradaioli del Nicchio',
   disclaimer:
-    'Fight Club non è un organo ufficiale della Nobile Contrada del Nicchio e non ne usa lo stemma.',
+    'Fight Club non è un organo ufficiale della Nobile Contrada del Nicchio.',
 
   /** Età minima per l’iscrizione (usata da modulo e testi). */
   etaMinima: 16, // TODO: confermare l’età minima

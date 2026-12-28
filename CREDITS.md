@@ -24,8 +24,8 @@ consenso alla pubblicazione.
 
 ## Logo
 
-Logo fornito dall'associazione (TODO: la scritta riporta ancora il vecchio nome "Shell Fighters": sostituire con il logo Fight Club) (`src/assets/brand/logo.webp`). Favicon, icone e `og.png`
-ne sono derivati con `npm run brand`. **Non** riproduce lo stemma della Nobile Contrada del Nicchio.
+Logo ufficiale di Fight Club, fornito dall'associazione (`src/assets/brand/logo.webp`, sfondo pergamena rimosso per
+renderlo trasparente). Favicon, icone e `og.png` ne sono derivati con `npm run brand`.
 
 ## Mappa
 

@@ -6,8 +6,9 @@ Nicchio che praticano **Boxe e Muay Thai**, ciascuna con due corsi: **Principian
 
 ## Regole d'identità (da rispettare sempre)
 
-- L'associazione è **indipendente**: **non** è un organo ufficiale della Contrada. Non usare né imitare lo stemma
-  ufficiale del Nicchio e non presentare il sito come sito della Contrada.
+- L'associazione è **indipendente**: **non** è un organo ufficiale della Contrada: non presentare il sito
+  come sito della Contrada. Il logo (scelto dall'associazione) riprende gli elementi araldici del Nicchio: non
+  aggiungere altrove copie dello stemma ufficiale né scrivere che il sito "non usa lo stemma".
 - La frase "Associazione sportiva indipendente di contradaioli del Nicchio" deve restare nel footer e in home
   (`SITE.indipendenza` in `src/config/site.ts`).
 - **Società chiusa**: iscrizione riservata ai contradaioli del Nicchio. **Niente corsi per bambini.** Niente lezione di
@@ -41,7 +42,7 @@ src/
     galleria.json           ★ elenco foto della galleria (file + alt + didascalia)
   content/eventi/*.md       ★ eventi e news (content collection, schema in src/content.config.ts)
   assets/
-    brand/logo.webp         ★ logo ufficiale (stemma con conchiglia e guantoni, sfondo trasparente)
+    brand/logo.webp         ★ logo ufficiale (scudo con conchiglia, corona e guantoni, nastro "Fight Club", sfondo trasparente)
     foto/                   foto di discipline, chi siamo, eventi (ottimizzate da astro:assets → AVIF/WebP)
     foto/galleria/          foto della galleria
   styles/tokens.css         design token (colori, font, spazi, movimento)
