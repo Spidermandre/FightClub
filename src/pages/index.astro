@@ -1,12 +1,10 @@
 ---
 import { Picture } from 'astro:assets';
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import Nastro from '../components/Nastro.astro';
 import Round from '../components/Round.astro';
 import DisciplinaCard from '../components/DisciplinaCard.astro';
-import EventoCard from '../components/EventoCard.astro';
 import Icona from '../components/Icona.astro';
 import Logo from '../components/Logo.astro';
 import { DISCIPLINE } from '../data/discipline';
@@ -14,9 +12,6 @@ import { SITE } from '../config/site';
 import { url } from '../lib/url';
 import fotoChiSiamo from '../assets/foto/chi-siamo.jpg';
 
-const eventi = (await getCollection('eventi', ({ data }) => !data.bozza))
-  .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf())
-  .slice(0, 3);
 ---
 <Base>
   <Hero />
@@ -96,21 +91,6 @@ const eventi = (await getCollection('eventi', ({ data }) => !data.bozza))
       <p class="come__nota" data-rivela>
         <strong>Riservato ai contradaioli del Nicchio.</strong> Non è una palestra aperta al pubblico: è casa nostra.
       </p>
-    </div>
-  </section>
-
-  <!-- ROUND 04 — Eventi -->
-  <section class="sezione eventi" aria-labelledby="t-eventi">
-    <div class="contenitore">
-      <div class="eventi__testa">
-        <Round numero="04" occhiello="Eventi e news" titolo="Dalla <em>palestra</em>" id="t-eventi" />
-        <a class="link-freccia" href={url('/eventi/')} data-rivela>Tutti gli eventi <Icona nome="freccia" /></a>
-      </div>
-      <ul class="eventi__griglia" role="list">
-        {eventi.map((e, i) => (
-          <li data-rivela style={`--ritardo:${i * 0.08}s`}><EventoCard evento={e} /></li>
-        ))}
-      </ul>
     </div>
   </section>
 
@@ -313,30 +293,6 @@ const eventi = (await getCollection('eventi', ({ data }) => !data.bozza))
     font-size: var(--t-m);
     color: var(--oro);
     margin-right: 0.4em;
-  }
-
-  /* ROUND 04 */
-  .eventi__testa {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: end;
-    gap: var(--s-4);
-    margin-bottom: var(--s-7);
-  }
-  .eventi__testa :global(.round) {
-    margin-bottom: 0;
-  }
-  .eventi__griglia {
-    display: grid;
-    gap: var(--s-6) var(--s-5);
-    list-style: none;
-    padding: 0;
-  }
-  @media (min-width: 44em) {
-    .eventi__griglia {
-      grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
-    }
   }
 
   /* Gong */

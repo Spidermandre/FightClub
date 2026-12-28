@@ -10,7 +10,7 @@ Immagini fornite dall'associazione:
 | `src/assets/foto/disciplina-boxe.jpg` | Pugile con guantoni rossi |
 | `src/assets/foto/disciplina-muay-thai.jpg` | Calcio circolare al sacco |
 
-Le altre immagini in `src/assets/foto/` (eventi, galleria) sono ancora **segnaposto grafici originali**, generati da
+Le altre immagini in `src/assets/foto/` (galleria) sono ancora **segnaposto grafici originali**, generati da
 `scripts/genera-segnaposto.mjs`, senza vincoli di licenza.
 
 Quando aggiungi foto vere, elencale qui con questo formato:

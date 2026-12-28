@@ -68,9 +68,7 @@ Tutti i segnaposto sono marcati con `TODO`: per trovarli cerca `TODO` nel proget
 | Profili Instagram, Facebook, TikTok | `src/config/site.ts` → `social` |
 | Età minima (ora 16) | `src/config/site.ts` → `etaMinima` |
 | Orari reali | `src/data/orari.json` |
-| Foto vere (discipline, chi siamo, eventi) | `src/assets/foto/` + testi `alt` in `src/data/discipline.ts` e negli articoli |
 | Foto della galleria | `src/assets/foto/galleria/` + `src/data/galleria.json` |
-| 3 articoli di esempio | `src/content/eventi/*.md` (sostituire o cancellare) |
 | Informativa privacy (da far verificare) | `src/pages/privacy.astro` |
 | Crediti delle foto | `CREDITS.md` |
 

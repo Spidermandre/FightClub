@@ -40,21 +40,20 @@ src/
     discipline.ts           ★ testi, corsi (principianti/avanzati) e foto delle 2 discipline
     orari.json              ★ orario settimanale
     galleria.json           ★ elenco foto della galleria (file + alt + didascalia)
-  content/eventi/*.md       ★ eventi e news (content collection, schema in src/content.config.ts)
   assets/
     brand/logo.webp         ★ logo ufficiale (conchiglia-pugile con guantoni, coralli, nastro "Fight Club", sfondo trasparente)
-    foto/                   foto di discipline, chi siamo, eventi (ottimizzate da astro:assets → AVIF/WebP)
+    foto/                   foto di discipline e chi siamo (ottimizzate da astro:assets → AVIF/WebP)
     foto/galleria/          foto della galleria
   styles/tokens.css         design token (colori, font, spazi, movimento)
   styles/global.css         reset, base, pulsanti, duotone, corde, prosa, animazioni, prefers-reduced-motion
   layouts/Base.astro        <head> SEO/OG, font, header, footer, WhatsApp flottante, comparsa allo scroll
   layouts/Pagina.astro      layout delle pagine interne (intestazione con titolo monumentale)
-  components/               Header, Footer, Logo, Hero, Round, Nastro, DisciplinaCard, EventoCard,
+  components/               Header, Footer, Logo, Hero, Round, Nastro, DisciplinaCard,
                             ModuloIscrizione, WhatsAppFlottante, Icona
   lib/url.ts                url() per i link interni (rispetta la base!) e dataIt()
   lib/orari.ts              lettura tipizzata di orari.json
   lib/whatsapp.ts           composizione del messaggio WhatsApp del modulo
-  pages/                    index, discipline/(index,[slug]), orari, galleria, eventi/(index,[id]),
+  pages/                    index, discipline/(index,[slug]), orari, galleria,
                             iscrizioni, privacy, 404
 public/                     favicon, icone, og.png, manifest, robots.txt (generati/statici)
 scripts/                    genera-brand.mjs, genera-segnaposto.mjs
@@ -69,28 +68,6 @@ Solo `src/config/site.ts`. Il numero WhatsApp va scritto **solo cifre con prefis
 Per la mappa aggiornare anche `palestra.lat` e `palestra.lon` (si trovano su openstreetmap.org, tasto destro → "Mostra indirizzo").
 L'età minima si propaga da sola a modulo, testi e privacy.
 
-### Aggiungere un evento o una news
-Creare `src/content/eventi/nome-breve.md` (il nome del file diventa l'URL `/eventi/nome-breve/`):
-
-```md
----
-titolo: "Titolo dell'evento"
-data: 2027-03-14            # AAAA-MM-GG
-tipo: evento                # evento | news
-descrizione: "Una o due frasi (max 200 caratteri): appare nelle card e nei motori di ricerca."
-immagine: ../../assets/foto/nome-foto.jpg
-alt: "Descrizione della foto per chi non vede"
-luogo: "Palestra Fight Club, Siena"   # facoltativo
-orario: "Dalle 19:00 alle 21:00"          # facoltativo
-bozza: false                # true = non pubblicato
----
-
-Testo in Markdown. Usare titoli `##`, elenchi, **grassetto**.
-```
-
-La foto va messa in `src/assets/foto/`. La home mostra automaticamente i 3 contenuti più recenti.
-Quando si sostituiscono gli articoli di esempio, cancellare i file con `segnaposto: true`.
-
 ### Aggiungere una foto alla galleria
 1. Copiare il file (JPG/PNG/WebP, lato lungo ≥ 1600 px) in `src/assets/foto/galleria/`.
 2. Aggiungere una voce in `src/data/galleria.json`: `{ "file": "nome.jpg", "alt": "…", "didascalia": "…" }`.
@@ -104,7 +81,7 @@ La tabella desktop, le schede mobile e il box orari di ogni pagina disciplina si
 
 ### Sostituire le foto segnaposto
 Sovrascrivere il file in `src/assets/foto/` **con lo stesso nome** (es. `disciplina-boxe.jpg`) e aggiornare l'`alt`
-corrispondente (`src/data/discipline.ts`, `src/pages/index.astro` per `chi-siamo.jpg`, frontmatter degli articoli).
+corrispondente (`src/data/discipline.ts`, `src/pages/index.astro` per `chi-siamo.jpg`).
 Le foto vengono mostrate con un filtro **duotone blu notte → oro** (classe `.duotone`), quindi qualunque foto diventa
 coerente con la palette. Aggiornare `CREDITS.md` con autore e fonte.
 

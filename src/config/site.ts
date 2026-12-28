@@ -64,5 +64,4 @@ export const MENU = [
   { href: '/discipline/', label: 'Discipline' },
   { href: '/orari/', label: 'Orari' },
   { href: '/galleria/', label: 'Galleria' },
-  { href: '/eventi/', label: 'Eventi' },
 ] as const;
